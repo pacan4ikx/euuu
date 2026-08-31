@@ -18,7 +18,7 @@
     "snapshot": "jest -u"
   },
   "devDependencies": {
-    "@babel/core": "^7.4.4",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-proposal-class-properties": "^7.4.4",
     "@babel/plugin-transform-classes": "^7.4.4",
     "@babel/preset-env": "^7.4.5",
@@ -39,7 +39,7 @@
     "@types/react-redux": "^7.0.9",
     "@types/react-router-dom": "^4.3.3",
     "@types/rebass__grid": "^6.0.5",
-    "@types/serve-static": "^1.13.2",
+    "@types/serve-static": "^2.2.0",
     "@types/styled-components": "4.0.2",
     "@types/trezor-connect": "^6.0.3",
     "@types/w3c-web-usb": "^1.0.3",
@@ -72,7 +72,7 @@
     "react-hot-loader": "^4.8.8",
     "robotstxt-webpack-plugin": "^5.0.0",
     "selfsigned": "^1.10.4",
-    "serve-static": "^1.14.1",
+    "serve-static": "^2.2.1",
     "sitemap-webpack-plugin": "^0.6.0",
     "style-loader": "^0.23.1",
     "ts-node": "^8.1.0",
@@ -84,7 +84,7 @@
     "webpack": "^4.33.0",
     "webpack-bundle-analyzer": "^3.3.2",
     "webpack-cli": "^3.3.3",
-    "webpack-dev-server": "^3.7.1",
+    "webpack-dev-server": "^5.2.6",
     "webpack-merge": "^4.2.1"
   },
   "dependencies": {
